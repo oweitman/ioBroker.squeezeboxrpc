@@ -124,7 +124,7 @@
       "program": "../iobroker.repochecker/index.js",
       "args": ["https://github.com/oweitman/ioBroker.squeezeboxrpc", "--local", "--env", "../iobroker.env"],
       "request": "launch",
-      "stopOnEntry": true,
+      "stopOnEntry": false,
       "skipFiles": ["<node_internals>/**"],
       "type": "node"
     }

@@ -4,19 +4,6 @@
     "version": "4.1.2",
     "news": {
       "4.1.2": {
-        "en": "fix test",
-        "de": "Fixtest",
-        "ru": "исправить тест",
-        "pt": "fix test",
-        "nl": "test repareren",
-        "fr": "fix test",
-        "it": "fix test",
-        "es": "fix test",
-        "pl": "test naprawy",
-        "uk": "виправлення тесту",
-        "zh-cn": "修复测试"
-      },
-      "4.1.1": {
         "en": "* Added the message \"help\": a description of all messages\n  for AI agents (e.g. pi-agent), and common.supportedMessages.help",
         "de": "* Nachricht „Hilfe“ hinzugefügt: Beschreibung aller Nachrichten\n  für AI-Agenten (z. B. pi-Agent) und common.supportedMessages.Help",
         "ru": "* Добавлено сообщение «help»: описание всех сообщений\n  для агентов искусственного интеллекта (например, pi-agent) и common.supportedMessages.help",
@@ -121,16 +108,8 @@
       "zh-cn": "SqueezeboxRPC：通过 RPC 协议控制 Logitech Media Server 的控制器",
       "uk": "SqueezeboxRPC: контролер для Logitech Media Server через протокол RPC"
     },
-    "authors": [
-      "oweitman <oweitman@gmx.de>"
-    ],
-    "keywords": [
-      "squeezebox",
-      "LMS",
-      "Logitech Media Server",
-      "Lyrion Media Server",
-      "music server"
-    ],
+    "authors": ["oweitman <oweitman@gmx.de>"],
+    "keywords": ["squeezebox", "LMS", "Logitech Media Server", "Lyrion Media Server", "music server"],
     "licenseInformation": {
       "type": "free",
       "license": "MIT"
@@ -142,10 +121,7 @@
     "readme": "https://github.com/oweitman/ioBroker.squeezeboxrpc/blob/main/README.md",
     "loglevel": "info",
     "tier": 3,
-    "restartAdapters": [
-      "vis",
-      "vis-2"
-    ],
+    "restartAdapters": ["vis", "vis-2"],
     "mode": "daemon",
     "type": "multimedia",
     "compact": true,
@@ -200,12 +176,8 @@
       "vis-2": ">=2.20.0"
     }
   },
-  "encryptedNative": [
-    "password"
-  ],
-  "protectedNative": [
-    "password"
-  ],
+  "encryptedNative": ["password"],
+  "protectedNative": ["password"],
   "native": {
     "server": "0.0.0.0",
     "port": 9000,
