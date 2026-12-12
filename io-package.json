@@ -174,7 +174,8 @@
     ],
     "ifInstalledDependencies": {
       "vis-2": ">=2.20.0"
-    }
+    },
+    "declareUsedResources": false
   },
   "encryptedNative": ["password"],
   "protectedNative": ["password"],

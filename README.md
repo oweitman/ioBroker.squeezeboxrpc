@@ -848,6 +848,12 @@ are contained in the following CLI documentation:
    ### **WORK IN PROGRESS**
 
 -->
+
+### **WORK IN PROGRESS**
+
+- add declareUsedResources=false
+- update packages
+
 ### 4.1.2 (2026-11-22)
 
 - fix test
