@@ -848,6 +848,15 @@ are contained in the following CLI documentation:
    ### **WORK IN PROGRESS**
 
 -->
+
+### **WORK IN PROGRESS**
+
+- add declareUsedResources=false
+- update packages
+- improve datapoints for type detector
+- add migration of existing datapoints
+- improve cover-art handling
+
 ### 4.1.2 (2026-11-22)
 
 - fix test

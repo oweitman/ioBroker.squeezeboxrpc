@@ -12,6 +12,7 @@ let squeezeboxServer;
 
 const IoSbServerRequire = require(`${__dirname}/lib/iosbserver`);
 const { COMMANDS, HELP } = require(`${__dirname}/lib/help`);
+const { migrateAllPlayerStates } = require(`${__dirname}/lib/playerStateMigration`);
 
 class Squeezeboxrpc extends utils.Adapter {
     /**
@@ -34,6 +35,12 @@ class Squeezeboxrpc extends utils.Adapter {
      */
     async onReady() {
         // Initialize your adapter here
+
+        try {
+            await migrateAllPlayerStates(this);
+        } catch (error) {
+            this.log.error(`Player state migration failed: ${error instanceof Error ? error.message : String(error)}`);
+        }
 
         // Reset the connection indicator during startup
         this.setState('info.connection', false, true);
