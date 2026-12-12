@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "squeezeboxrpc",
-    "version": "4.1.2",
+    "version": "5.0.0",
     "news": {
+      "5.0.0": {
+        "en": "add declareUsedResources=false\nupdate packages\nimprove datapoints for type detector\nadd migration of existing datapoints\nimprove cover-art handling",
+        "de": "add declareUsedResources=False\nPakete updaten\nDatenpunkte für Typmelder verbessern\nMigration vorhandener Datenpunkte\nCover besser handhaben",
+        "ru": "добавить declareUsedresources=false\nпакеты обновлений\nулучшить точки данных для детектора типов\nдобавить миграцию существующих точек данных\nулучшить обработку обложек",
+        "pt": "add declareUsedResources=false\natualizar pacotes\nmelhore os dados do detector de tipos\nadicionar migração de datapoints\nmelhore o manuseio da capa",
+        "nl": "voeg declareUsedResources=false toe\npakketten bijwerken\ndatapunten verbeteren voor typedetector\nmigratie van bestaande datapunten toevoegen\nde verwerking van albumhoezen verbeteren",
+        "fr": "add DeclarUsedResources=False\npacks de mise à jour\naméliorer les points de données du détecteur\najouter la migration de points existants\naméliorer la gestion de la pochette",
+        "it": "add declareUsedResources=false\nupdate pack\nmigliorare i datapoint per i type detector\naggiungere migrazioni di datapoint\ngestire meglio le copertine",
+        "es": "añadir declareUsedResources=false\nactualizar paquetes\nmejorar los puntos de datos del detector\nañadir migración de puntos de datos actuales\nmejorar el manejo de la portada",
+        "pl": "dodaj DeclareUsedResources=fałsz\naktualizuj pakiety\nulepszanie punktów danych dla detektora typów\ndodać migrację istniejących punktów danych\npoprawa obsługi okładek",
+        "uk": "додати declareusedResources=Неправда\nоновлення пакетів\nпокращити точки даних для детектора типу\nдодати міграцію існуючих точок даних\nпокращити обробку обкладинок",
+        "zh-cn": "添加声明使用资源=假\n更新软件包\n改进类型检测器的数据点\n添加现有数据点的迁移\n改善封面艺术处理"
+      },
       "4.1.2": {
         "en": "* Added the message \"help\": a description of all messages\n  for AI agents (e.g. pi-agent), and common.supportedMessages.help",
         "de": "* Nachricht „Hilfe“ hinzugefügt: Beschreibung aller Nachrichten\n  für AI-Agenten (z. B. pi-Agent) und common.supportedMessages.Help",
@@ -108,8 +121,16 @@
       "zh-cn": "SqueezeboxRPC：通过 RPC 协议控制 Logitech Media Server 的控制器",
       "uk": "SqueezeboxRPC: контролер для Logitech Media Server через протокол RPC"
     },
-    "authors": ["oweitman <oweitman@gmx.de>"],
-    "keywords": ["squeezebox", "LMS", "Logitech Media Server", "Lyrion Media Server", "music server"],
+    "authors": [
+      "oweitman <oweitman@gmx.de>"
+    ],
+    "keywords": [
+      "squeezebox",
+      "LMS",
+      "Logitech Media Server",
+      "Lyrion Media Server",
+      "music server"
+    ],
     "licenseInformation": {
       "type": "free",
       "license": "MIT"
@@ -121,7 +142,10 @@
     "readme": "https://github.com/oweitman/ioBroker.squeezeboxrpc/blob/main/README.md",
     "loglevel": "info",
     "tier": 3,
-    "restartAdapters": ["vis", "vis-2"],
+    "restartAdapters": [
+      "vis",
+      "vis-2"
+    ],
     "mode": "daemon",
     "type": "multimedia",
     "compact": true,
@@ -177,8 +201,12 @@
     },
     "declareUsedResources": false
   },
-  "encryptedNative": ["password"],
-  "protectedNative": ["password"],
+  "encryptedNative": [
+    "password"
+  ],
+  "protectedNative": [
+    "password"
+  ],
   "native": {
     "server": "0.0.0.0",
     "port": 9000,

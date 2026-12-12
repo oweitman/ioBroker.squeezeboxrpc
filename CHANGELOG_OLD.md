@@ -1,4 +1,8 @@
 # Older changes
+## 3.0.1 (2026-09-08)
+
+- fix little regressions
+
 ## 3.0.0 (2026-09-07)
 
 - complete rework of the LMS API

@@ -848,8 +848,7 @@ are contained in the following CLI documentation:
    ### **WORK IN PROGRESS**
 
 -->
-
-### **WORK IN PROGRESS**
+### 5.0.0 (2026-12-12)
 
 - add declareUsedResources=false
 - update packages
@@ -875,10 +874,6 @@ are contained in the following CLI documentation:
 
 - (@oweitman) Migrated to React 19 and `vis-2@2.20.x`
   (vis-2 >= 2.20.0 is required now)
-
-### 3.0.1 (2026-09-08)
-
-- fix little regressions
 
 Older entries are in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
