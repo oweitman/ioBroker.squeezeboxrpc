@@ -11,6 +11,8 @@ export default [
             'widgets/squeezeboxrpc/build/squeezeboxrpc-dist.js',
             'widgets/squeezeboxrpc/js/date.format.js',
             '.dev-server/**',
+            'tmp/**',
+            'docs/coverage/**',
             'backup/**',
             '*.test.js',
             'test/**/*.js',

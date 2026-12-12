@@ -1,9 +1,18 @@
 // Specialized tsconfig for type-checking js files
 {
-    "extends": "./tsconfig.json",
-    "compilerOptions": {
-        "types": ["node", "mocha"]
-    },
-    "include": ["**/*.js", "**/*.d.ts"],
-    "exclude": ["**/build", "node_modules/", "coverage/", "widgets/", "src-widgets/", "bin/translate.js"]
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["node", "mocha"]
+  },
+  "include": ["**/*.js", "**/*.d.ts"],
+  "exclude": [
+    "**/build",
+    "node_modules/",
+    "coverage/",
+    "docs/coverage/",
+    "tmp/",
+    "widgets/",
+    "src-widgets/",
+    "bin/translate.js"
+  ]
 }

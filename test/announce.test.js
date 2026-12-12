@@ -167,8 +167,10 @@ describe('announcement playback', () => {
 
     it('captures the original state when the first announcement is received', async () => {
         const { announcement, commands } = createAnnouncement();
-        let releaseQueue;
-        announcement.queue = new Promise(resolve => (releaseQueue = resolve));
+        let releaseQueue = () => {};
+        announcement.queue = new Promise(resolve => {
+            releaseQueue = () => resolve(undefined);
+        });
 
         const gong = announcement.start('http://example.org/gong.mp3');
 
