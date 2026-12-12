@@ -20,7 +20,11 @@ describe('player state migration', () => {
             getObjectAsync: async id => objects.get(id),
             extendObjectAsync: async (id, patch) => {
                 writes.push(['object', id, patch]);
-                Object.assign(objects.get(id).common, patch.common);
+                const object = objects.get(id);
+                if (!object) {
+                    throw new Error(`Missing test object: ${id}`);
+                }
+                Object.assign(object.common, patch.common);
             },
             getStateAsync: async () => ({ val: 1 }),
             setStateAsync: async (...args) => writes.push(['state', ...args]),
@@ -31,9 +35,13 @@ describe('player state migration', () => {
     it('updates existing player metadata and converts the stored connection value at startup', async () => {
         const { adapter, writes } = fixture();
         await migrateAllPlayerStates(adapter);
-        expect(writes).to.deep.include(['object', 'Players.Living_Room.Connected', {
-            common: { type: 'boolean', role: 'indicator.reachable' },
-        }]);
+        expect(writes).to.deep.include([
+            'object',
+            'Players.Living_Room.Connected',
+            {
+                common: { type: 'boolean', role: 'indicator.reachable' },
+            },
+        ]);
         expect(writes).to.deep.include(['state', 'Players.Living_Room.Connected', true, true]);
         expect(writes.filter(write => write[0] === 'object')).to.have.length(4);
     });

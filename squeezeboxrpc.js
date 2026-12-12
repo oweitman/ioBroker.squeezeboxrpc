@@ -28,6 +28,7 @@ class Squeezeboxrpc extends utils.Adapter {
         this.on('unload', this.onUnload.bind(this));
         this.on('message', this.onMessage.bind(this));
         this.serverInitialization = null;
+        this.pendingMessages = [];
     }
 
     /**
@@ -57,6 +58,9 @@ class Squeezeboxrpc extends utils.Adapter {
                 this.subscribeStates('*');
             })();
             await this.serverInitialization;
+            for (const message of this.pendingMessages.splice(0)) {
+                squeezeboxServer.processMessages(message);
+            }
         }
     }
 
@@ -82,6 +86,10 @@ class Squeezeboxrpc extends utils.Adapter {
             return;
         }
         if (typeof obj === 'object' && obj.message) {
+            if (!this.serverInitialization) {
+                this.pendingMessages.push(obj);
+                return;
+            }
             await this.serverInitialization;
             squeezeboxServer?.processMessages(obj);
         }

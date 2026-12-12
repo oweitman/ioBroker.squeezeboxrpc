@@ -1,9 +1,9 @@
 {
   "common": {
     "name": "squeezeboxrpc",
-    "version": "5.0.0",
+    "version": "5.0.1",
     "news": {
-      "5.0.0": {
+      "5.0.1": {
         "en": "add declareUsedResources=false\nupdate packages\nimprove datapoints for type detector\nadd migration of existing datapoints\nimprove cover-art handling",
         "de": "add declareUsedResources=False\nPakete updaten\nDatenpunkte für Typmelder verbessern\nMigration vorhandener Datenpunkte\nCover besser handhaben",
         "ru": "добавить declareUsedresources=false\nпакеты обновлений\nулучшить точки данных для детектора типов\nдобавить миграцию существующих точек данных\nулучшить обработку обложек",

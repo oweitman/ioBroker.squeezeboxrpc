@@ -1361,7 +1361,7 @@
   }
 
   // ../package.json
-  var version = "5.0.0";
+  var version = "5.0.1";
 
   // squeezeboxrpc/js/textImage.js
   String.prototype.regexIndexOf = function(regex, startpos) {
