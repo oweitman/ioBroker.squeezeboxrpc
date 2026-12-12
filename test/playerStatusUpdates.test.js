@@ -42,6 +42,9 @@ function createPlayer() {
         getObject(name, callback) {
             callback(null, {});
         },
+        async getObjectAsync() {
+            return null;
+        },
         setState(name, value, ack) {
             writes.push({ name, value, ack });
         },

@@ -853,6 +853,8 @@ are contained in the following CLI documentation:
 
 - add declareUsedResources=false
 - update packages
+- improve datapoints for type detector
+- add migration of existing datapoints
 
 ### 4.1.2 (2026-11-22)
 
