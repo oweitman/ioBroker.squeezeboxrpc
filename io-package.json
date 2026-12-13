@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "squeezeboxrpc",
-    "version": "5.0.1",
+    "version": "5.1.0",
     "news": {
+      "5.1.0": {
+        "en": "- add PlaylistShuffleButton with shuffle playlist (true) and dont shuffle (false)\n  for type detector\n- The role for the “PlaylistShuffle” data point has been changed and will be\n  taken into account during the automatic migration.",
+        "de": "- PlaylistShuffleButton mit Shuffle-Playlist hinzufügen (Wahr) und nicht mischen (Falsch)\n  für Typmelder\n- Die Rolle des Datenpunkts „PlaylistShuffle“ wurde geändert\n  bei der automatischen Migration berücksichtigt.",
+        "ru": "- добавьте кнопку PlaylistShuffleButton с функцией «перемешивать» плейлист (правда) и «Не перемешивать» (false)\n  для детектора типа\n- Роль точки данных «PlaylistShuffle» изменена и будет\n  учтено при автоматической миграции.",
+        "pt": "- adicione playlistShuffleButton com playlist (true) e não shuffleButton (false)\n  para detector\n- A função do ponto de dados “PlaylistShuffle” foi alterada e será\n  tido em conta durante a migração automática.",
+        "nl": "- afspeellijsten toevoegen ShuffleButton met de afspeellijst in willekeurige volgorde (waar) en niet in willekeurige volgorde afspelen (onwaar)\n  voor typedetector\n- De rol voor het datapunt „PlaylistShuffle” is gewijzigd en zal\n  waarmee rekening is gehouden tijdens de automatische migratie.",
+        "fr": "- ajoutez PlaylistShuffleButton avec playlist aléatoire (true) et Don't Shuffle (faux)\n  pour type detector\n- Le rôle du point de données « PlaylistShuffle » a été modifié et sera\n  pris en compte lors de la migration automatique.",
+        "it": "- aggiunga PlaylistShuffleButton con playlist shuffle (true) e no (false)\n  per type detector\n- Il ruolo del data point «PlaylistShuffle» è stato cambiato e sarà\n  tenuto conto durante la migrazione automatica.",
+        "es": "- añadir PlaylistShuffleButton con reproducción aleatoria (true) y no barajar (false)\n  para detector tipo\n- El rol del punto de datos «PlaylistShuffle» se ha cambiado y será\n  tenido en cuenta durante la migración automática.",
+        "pl": "- dodaj playlistShuffleButton z playlistą shuffle (true) i nie shuffle (false)\n  dla detektora typu\n- Rola punktu danych „PlayListShuffle” została zmieniona i będzie\n  uwzględniane podczas automatycznej migracji.",
+        "uk": "- Додати списки відтворенняShuffleButton з перетасовим списком відтворення (true) і не перемішувати (false)\n  для типу детектора\n- Роль точки даних «PlaylistShuffle» була змінена і буде\n  враховується при автоматичній міграції.",
+        "zh-cn": "-添加带有随机播放列表的 playlistShuffleButton（真）和不要随机播放（假）\n  用于类型探测器\n-“PlaylistShuffle” 数据点的角色已更改，将变为\n  在自动迁移期间考虑在内。"
+      },
       "5.0.1": {
         "en": "add declareUsedResources=false\nupdate packages\nimprove datapoints for type detector\nadd migration of existing datapoints\nimprove cover-art handling",
         "de": "add declareUsedResources=False\nPakete updaten\nDatenpunkte für Typmelder verbessern\nMigration vorhandener Datenpunkte\nCover besser handhaben",
@@ -80,19 +93,6 @@
         "pl": "kompletna przeróbka interfejsu API LMS\ndodaj eksperymentalną obsługę websocket, używaną tylko z kompilacją LMS 9.2 po 5.9.2026",
         "uk": "повна переробка LMS API\nдодати експериментальну підтримку веб-сокетів, яка може бути використана лише для збірки LMS 9.2 після 5.9.2026",
         "zh-cn": "完成对 LMS API 的修改\n添加实验性 websocket 支持，仅适用于 5.9.2026 之后的 LMS 9.2 版本"
-      },
-      "2.0.2": {
-        "en": "Fix io-package.json",
-        "de": "io-package.json korrigiert",
-        "ru": "Исправлен файл io-package.json",
-        "pt": "Corrigido o arquivo io-package.json",
-        "nl": "io-package.json gecorrigeerd",
-        "fr": "Correction du fichier io-package.json",
-        "it": "Corretto il file io-package.json",
-        "es": "Corregido el archivo io-package.json",
-        "pl": "Poprawiono plik io-package.json",
-        "uk": "Виправлено файл io-package.json",
-        "zh-cn": "修复 io-package.json"
       }
     },
     "titleLang": {

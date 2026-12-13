@@ -69,6 +69,7 @@
     "pb_preset_5": "Présélection 5",
     "pb_preset_6": "Présélection 6",
     "pb_rewind": "Rewind song",
+    "pb_playlist shuffle button": "Activer ou désactiver la lecture aléatoire des morceaux",
     "psp_playlist index": "Index de la chanson en cours dans la liste de lecture",
     "psp_id": "ID de la liste de lecture",
     "psp_url": "URL du fichier de la chanson.",

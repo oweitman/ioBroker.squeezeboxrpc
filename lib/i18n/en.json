@@ -69,6 +69,7 @@
     "pb_preset_5": "Preset 5",
     "pb_preset_6": "Preset 6",
     "pb_rewind": "Rewind song",
+    "pb_playlist shuffle button": "Enable or disable song shuffle",
     "psp_playlist index": "Index of the current song in the playlist",
     "psp_id": "ID of the playlist",
     "psp_url": "Song file url.",

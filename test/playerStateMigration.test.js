@@ -10,6 +10,7 @@ describe('player state migration', () => {
             ['Players.Living_Room.Connected', { type: 'state', common: { role: 'value', type: 'number' } }],
             ['Players.Living_Room.btnForward', { type: 'state', common: { role: 'button.forward', type: 'boolean' } }],
             ['Players.Living_Room.btnRewind', { type: 'state', common: { role: 'button.reverse', type: 'boolean' } }],
+            ['Players.Living_Room.PlaylistShuffle', { type: 'state', common: { role: 'media.mode.shuffle', type: 'number' } }],
         ]);
         const writes = [];
         const adapter = {
@@ -43,7 +44,12 @@ describe('player state migration', () => {
             },
         ]);
         expect(writes).to.deep.include(['state', 'Players.Living_Room.Connected', true, true]);
-        expect(writes.filter(write => write[0] === 'object')).to.have.length(4);
+        expect(writes).to.deep.include([
+            'object',
+            'Players.Living_Room.PlaylistShuffle',
+            { common: { role: 'media.shuffle.mode' } },
+        ]);
+        expect(writes.filter(write => write[0] === 'object')).to.have.length(5);
     });
 
     it('checks a reactivated player and skips metadata already migrated', async () => {

@@ -69,6 +69,7 @@
     "pb_preset_5": "预设 5",
     "pb_preset_6": "预设 6",
     "pb_rewind": "快退歌曲",
+    "pb_playlist shuffle button": "开启或关闭歌曲随机播放",
     "psp_playlist index": "当前歌曲在播放列表中的索引",
     "psp_id": "播放列表的 ID",
     "psp_url": "歌曲文件的 URL。",

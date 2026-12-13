@@ -1,4 +1,9 @@
 # Older changes
+## 4.0.0 (2026-11-03)
+
+- (@oweitman) Migrated to React 19 and `vis-2@2.20.x`
+  (vis-2 >= 2.20.0 is required now)
+
 ## 3.0.1 (2026-09-08)
 
 - fix little regressions
