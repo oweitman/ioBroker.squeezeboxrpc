@@ -11,7 +11,7 @@
         "@module-federation/vite": "^1.23.11",
         "@mui/icons-material": "^9.5.0",
         "@mui/material": "^9.5.0",
-        "@mui/system": "^9.5.0",
+        "@mui/system": "^9.6.0",
         "@types/ace": "^0.0.52",
         "iobroker.squeezeboxrpc": "file:..",
         "react": "^19.3.1",
